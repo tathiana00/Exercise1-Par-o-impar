@@ -1,0 +1,14 @@
+import java.util.Scanner;
+
+public class ParImpar {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+
+        int numero = scanner.nextInt();
+        String[] resultado = {"even", "odd"};
+
+        System.out.println(resultado[numero % 2]);
+
+        scanner.close();
+    }
+}
